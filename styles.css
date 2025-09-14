@@ -1,0 +1,145 @@
+:root {
+    --primary: #5a8dee;
+    --accent: #f5f7fa;
+    --success: #43b581;
+    --danger: #e74c3c;
+    --text: #222;
+    --radius: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--text);
+    background: var(--accent);
+}
+
+header {
+    padding: 20px 0;
+    text-align: center;
+    background: var(--primary);
+    color: #fff;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+main {
+    max-width: 800px;
+    margin: 32px auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: var(--radius);
+}
+
+section {
+    margin-bottom: 24px;
+    padding: 16px;
+    background: var(--accent);
+    border-radius: var(--radius);
+}
+
+section h2 {
+    text-align: center;
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form label {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+form input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #dbeafe;
+    background: #f8fafc;
+}
+
+form input:focus {
+    border: 1.5px solid var(--primary);
+    outline: none;
+    background: #fff;
+}
+
+form button {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+[data-testId="bookItem"] {
+    padding: 12px;
+    border: 1px solid #e0e7ef;
+    border-radius: var(--radius);
+    margin: 12px 0;
+    background: #fff;
+}
+
+[data-testId="bookItem"] h3 {
+    margin-bottom: 6px;
+    color: var(--primary);
+    font-size: 1rem;
+}
+
+[data-testId="bookItem"] p {
+    margin: 6px 0;
+    color: #444;
+}
+
+button[data-testId] {
+    border: none;
+    padding: 8px 12px;
+    margin-right: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+button[data-testId="bookItemIsCompleteButton"] {
+    background: var(--success);
+    color: #fff;
+}
+
+button[data-testId="bookItemDeleteButton"] {
+    background: var(--danger);
+    color: #fff;
+}
+
+footer {
+    width: 100%;
+    padding: 14px 0;
+    background: var(--primary);
+    color: #fff;
+    text-align: center;
+    font-size: 1rem;
+    border-radius: 0 0 var(--radius) var(--radius);
+    margin-top: 32px;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: #dbeafe;
+}
